@@ -27,6 +27,7 @@ const isPublicRoute = createRouteMatcher([
   "/get-started", "/downloads", "/improvements", "/tools(.*)", "/whats-the-play",
   "/essential-eight",
   "/terms", "/privacy", "/cookies", "/refunds",
+  "/unsubscribe", "/unsubscribe(.*)", "/api/unsubscribe",
 ])
 
 // Graceful fallback: allow all requests if Clerk isn't configured
