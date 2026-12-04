@@ -90,10 +90,10 @@ export function WaitlistPopup() {
             <DialogContent className="sm:max-w-md">
                 <DialogHeader>
                     <DialogTitle className="text-2xl">
-                        🛡️ ABC of Cyber – get the early drop
+                        Keep me informed
                     </DialogTitle>
                     <DialogDescription className="text-base pt-2">
-                        Cyber security without the scare tactics. Drop your email to be notified when new lessons land, plus 50% off founder pricing on any paid tier we launch.
+                        Let me know when new ABC of Cyber lessons are published.
                     </DialogDescription>
                 </DialogHeader>
 
@@ -126,7 +126,7 @@ export function WaitlistPopup() {
                             className="w-full"
                             disabled={loading}
                         >
-                            {loading ? 'Signing up...' : 'Keep me posted'}
+                            {loading ? 'Signing up...' : 'Keep me informed'}
                         </Button>
 
                         <p className="text-xs text-muted-foreground text-center">

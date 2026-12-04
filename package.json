@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "test": "node --import tsx --test --test-concurrency=1 tests/usage-database.test.ts"
+    "test": "node --import tsx --test --test-concurrency=1 tests/usage-database.test.ts && node --test tests/email-unsubscribe.test.mjs"
   },
   "dependencies": {
     "@clerk/nextjs": "^7.2.8",
